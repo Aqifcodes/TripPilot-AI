@@ -1,0 +1,385 @@
+destination,country
+Bali, Indonesia
+Ubud, Indonesia
+Nusa Penida, Indonesia
+Bangkok, Thailand
+Phuket, Thailand
+Krabi, Thailand
+Chiang Mai, Thailand
+Singapore, Singapore
+Kuala Lumpur, Malaysia
+Langkawi, Malaysia
+Tokyo, Japan
+Kyoto, Japan
+Osaka, Japan
+Seoul, South Korea
+Jeju Island, South Korea
+Dubai, UAE
+Abu Dhabi, UAE
+Doha, Qatar
+Muscat, Oman
+Istanbul, Turkey
+Cappadocia, Turkey
+Paris, France
+Nice, France
+London, United Kingdom
+Edinburgh, United Kingdom
+Barcelona, Spain
+Madrid, Spain
+Seville, Spain
+Rome, Italy
+Venice, Italy
+Florence, Italy
+Milan, Italy
+Amsterdam, Netherlands
+Prague, Czech Republic
+Vienna, Austria
+Zurich, Switzerland
+Geneva, Switzerland
+Interlaken, Switzerland
+Santorini, Greece
+Mykonos, Greece
+Athens, Greece
+Budapest, Hungary
+Berlin, Germany
+Munich, Germany
+Brussels, Belgium
+Lisbon, Portugal
+Porto, Portugal
+Reykjavik, Iceland
+Stockholm, Sweden
+Oslo, Norway
+Copenhagen, Denmark
+New York, USA
+Los Angeles, USA
+San Francisco, USA
+Las Vegas, USA
+Miami, USA
+Chicago, USA
+Seattle, USA
+Boston, USA
+Washington DC, USA
+Honolulu, USA
+Toronto, Canada
+Vancouver, Canada
+Montreal, Canada
+Banff, Canada
+Sydney, Australia
+Melbourne, Australia
+Gold Coast, Australia
+Perth, Australia
+Brisbane, Australia
+Auckland, New Zealand
+Queenstown, New Zealand
+Cape Town, South Africa
+Marrakech, Morocco
+Cairo, Egypt
+Mauritius, Mauritius
+Seychelles, Seychelles
+Maldives, Maldives
+Bora Bora, French Polynesia
+
+Jaipur,India
+Udaipur,India
+Jaisalmer,India
+Pushkar,India
+Ranthambore,India
+Khajuraho,India
+Madurai,India
+Mahabalipuram,India
+Chikmagalur,India
+Dharamshala,India
+Spiti Valley,India
+Nainital,India
+
+Yogyakarta,Indonesia
+Lombok,Indonesia
+Komodo Island,Indonesia
+
+Pattaya,Thailand
+Koh Samui,Thailand
+Ayutthaya,Thailand
+
+Nara,Japan
+Hiroshima,Japan
+Hakone,Japan
+
+Busan,South Korea
+Incheon,South Korea
+Gyeongju,South Korea
+
+Johor Bahru,Malaysia
+Penang,Malaysia
+Malacca,Malaysia
+
+Sentosa,Singapore
+Marina Bay,Singapore
+Jurong East,Singapore
+
+Sharjah,UAE
+Ras Al Khaimah,UAE
+Fujairah,UAE
+
+Antalya,Turkey
+Izmir,Turkey
+Bodrum,Turkey
+
+Lucerne,Switzerland
+Zermatt,Switzerland
+Lausanne,Switzerland
+
+Salzburg,Austria
+Innsbruck,Austria
+Hallstatt,Austria
+
+Cologne,Germany
+Hamburg,Germany
+Dresden,Germany
+
+Valencia,Spain
+Granada,Spain
+Bilbao,Spain
+
+Naples,Italy
+Cinque Terre,Italy
+Verona,Italy
+
+Lyon,France
+Bordeaux,France
+Strasbourg,France
+
+Manchester,United Kingdom
+Liverpool,United Kingdom
+Bath,United Kingdom
+
+Rotterdam,Netherlands
+The Hague,Netherlands
+Utrecht,Netherlands
+
+Bruges,Belgium
+Ghent,Belgium
+Antwerp,Belgium
+
+Krakow,Poland
+Warsaw,Poland
+Gdansk,Poland
+
+Bratislava,Slovakia
+Kosice,Slovakia
+Poprad,Slovakia
+
+Ljubljana,Slovenia
+Lake Bled,Slovenia
+Piran,Slovenia
+
+Dubrovnik,Croatia
+Split,Croatia
+Zagreb,Croatia
+
+Sofia,Bulgaria
+Plovdiv,Bulgaria
+Varna,Bulgaria
+
+Bucharest,Romania
+Brasov,Romania
+Sibiu,Romania
+
+Helsinki,Finland
+Turku,Finland
+Rovaniemi,Finland
+
+Gothenburg,Sweden
+Malmo,Sweden
+Kiruna,Sweden
+
+Bergen,Norway
+Tromso,Norway
+Stavanger,Norway
+
+Odense,Denmark
+Aarhus,Denmark
+Skagen,Denmark
+
+Galway,Ireland
+Cork,Ireland
+Killarney,Ireland
+
+Porto,Portugal
+Faro,Portugal
+Sintra,Portugal
+
+Brno,Czech Republic
+Cesky Krumlov,Czech Republic
+Karlovy Vary,Czech Republic
+
+Luxembourg City,Luxembourg
+Vianden,Luxembourg
+Echternach,Luxembourg
+
+Moscow,Russia
+Saint Petersburg,Russia
+Kazan,Russia
+
+Tbilisi,Georgia
+Batumi,Georgia
+Kutaisi,Georgia
+
+Yerevan,Armenia
+Dilijan,Armenia
+Gyumri,Armenia
+
+Baku,Azerbaijan
+Sheki,Azerbaijan
+Gabala,Azerbaijan
+
+Jerusalem,Israel
+Tel Aviv,Israel
+Haifa,Israel
+
+Petra,Jordan
+Amman,Jordan
+Aqaba,Jordan
+
+Riyadh,Saudi Arabia
+Jeddah,Saudi Arabia
+AlUla,Saudi Arabia
+
+Salalah,Oman
+Nizwa,Oman
+Sohar,Oman
+
+Lusail,Qatar
+Al Wakrah,Qatar
+Al Khor,Qatar
+
+Manama,Bahrain
+Muharraq,Bahrain
+Riffa,Bahrain
+
+Kuwait City,Kuwait
+Salmiya,Kuwait
+Fahaheel,Kuwait
+
+Kathmandu,Nepal
+Pokhara,Nepal
+Chitwan,Nepal
+
+Paro,Bhutan
+Thimphu,Bhutan
+Punakha,Bhutan
+
+Kandy,Sri Lanka
+Galle,Sri Lanka
+Ella,Sri Lanka
+
+Dhaka,Bangladesh
+Cox's Bazar,Bangladesh
+Sylhet,Bangladesh
+
+Karachi,Pakistan
+Lahore,Pakistan
+Hunza Valley,Pakistan
+
+Hanoi,Vietnam
+Ho Chi Minh City,Vietnam
+Da Nang,Vietnam
+
+Siem Reap,Cambodia
+Phnom Penh,Cambodia
+Kampot,Cambodia
+
+Luang Prabang,Laos
+Vientiane,Laos
+Vang Vieng,Laos
+
+Yangon,Myanmar
+Bagan,Myanmar
+Inle Lake,Myanmar
+
+Manila,Philippines
+Cebu,Philippines
+Palawan,Philippines
+
+Taipei,Taiwan
+Taichung,Taiwan
+Kaohsiung,Taiwan
+
+Beijing,China
+Shanghai,China
+Guilin,China
+
+Ulaanbaatar,Mongolia
+Terelj,Mongolia
+Kharkhorin,Mongolia
+
+Sydney,Australia
+Melbourne,Australia
+Cairns,Australia
+
+Wellington,New Zealand
+Rotorua,New Zealand
+Christchurch,New Zealand
+
+Mexico City,Mexico
+Cancun,Mexico
+Tulum,Mexico
+
+Havana,Cuba
+Varadero,Cuba
+Trinidad,Cuba
+
+Nassau,Bahamas
+Freeport,Bahamas
+Paradise Island,Bahamas
+
+Punta Cana,Dominican Republic
+Santo Domingo,Dominican Republic
+La Romana,Dominican Republic
+
+Lima,Peru
+Cusco,Peru
+Machu Picchu,Peru
+
+Rio de Janeiro,Brazil
+Sao Paulo,Brazil
+Salvador,Brazil
+
+Buenos Aires,Argentina
+Mendoza,Argentina
+Bariloche,Argentina
+
+Santiago,Chile
+Valparaiso,Chile
+San Pedro de Atacama,Chile
+
+Bogota,Colombia
+Medellin,Colombia
+Cartagena,Colombia
+
+Quito,Ecuador
+Guayaquil,Ecuador
+Banos,Ecuador
+
+Cape Town,South Africa
+Johannesburg,South Africa
+Durban,South Africa
+
+Mombasa,Kenya
+Nairobi,Kenya
+Maasai Mara,Kenya
+
+Arusha,Tanzania
+Zanzibar,Tanzania
+Serengeti,Tanzania
+
+Marrakech,Morocco
+Casablanca,Morocco
+Chefchaouen,Morocco
+
+Tunis,Tunisia
+Sidi Bou Said,Tunisia
+Hammamet,Tunisia
+
+Cairo,Egypt
+Luxor,Egypt
+Aswan,Egypt
